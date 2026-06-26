@@ -1,2 +1,3 @@
 # What-is-Base-MCP
 Base MCP connects AI agents to the Base blockchain. It lets your AI (like Claude or Cursor) do real onchain actions using simple words.  The latest update added 13 projects as skills. Now agents can swap tokens, buy NFTs, launch coins, earn yield, and more — all from chat. You review and sign every transaction in your own wallet
+Integrating turns your dApp into an easy tool for AI users. People just tell their agent what they want in plain English. No complex UI needed. This brings new users, more activity, and puts projects right in the middle of the growing AI agent economy on Base. 
